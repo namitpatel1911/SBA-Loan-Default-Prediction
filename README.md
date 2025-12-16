@@ -214,21 +214,16 @@ This project demonstrates proficiency in:
 
 ## 👤 Author
 
-**Your Name**
-- 📧 Email: your.email@example.com
-- 💼 LinkedIn: [linkedin.com/in/yourprofile](https://linkedin.com/in/yourprofile)
-- 🌐 Portfolio: [yourwebsite.com](https://yourwebsite.com)
+**Namit Patel**
+- 📧 Email: namitpatel1911@gmail.com
+- 💼 LinkedIn:(https://www.linkedin.com/in/namitpatel1911/)
 
-## 📄 License
-
-This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
 ## 🙏 Acknowledgments
 
 - **U.S. Small Business Administration** for loan data
 - **Federal Reserve Economic Data (FRED)** for economic indicators
 - **U.S. Census Bureau** for business demographics
-- **Case Western Reserve University** - Dealing with Data course
 - **Google Gemini AI** for analysis assistance
 
 ## 📞 Contact
